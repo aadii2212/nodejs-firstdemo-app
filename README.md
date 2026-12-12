@@ -42,7 +42,7 @@ Run the Application Locally
 
 1. Clone the Repository
    
-gh repo clone aadii2212/nodejs-firstdemo-app
+[gh repo clone aadii2212/nodejs-firstdemo-app](https://github.com/aadii2212/nodejs-firstdemo-app.git)
 
 
 3. Navigate to the Project
