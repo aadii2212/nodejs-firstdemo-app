@@ -19,7 +19,7 @@ Technologies Used
 
 Project Structure
 
-nodejs-demo-app/
+nodejs-firstdemo-app/
 │
 ├── app.js
 ├── app.test.js
@@ -42,11 +42,11 @@ Run the Application Locally
 
 1. Clone the Repository
 
-git clone https://github.com/YOUR_USERNAME/nodejs-demo-app.git
+
 
 2. Navigate to the Project
 
-cd nodejs-demo-app
+cd nodejs-firstdemo-app
 
 3. Install Dependencies
 
@@ -72,11 +72,11 @@ Docker Deployment
 
 1. Build Docker Image
 
-docker build -t nodejs-demo-app .
+docker build -t nodejs-firstdemo-app .
 
 2. Run Docker Container
 
-docker run -d -p 3000:3000 --name my-node-container nodejs-demo-app
+docker run -d -p 3000:3000 --name my-node-container nodejs-firstdemo-app
 
 3. Check Running Containers
 
@@ -95,15 +95,15 @@ Docker Hub
 The Docker image is stored in Docker Hub.
 
 Docker Hub Repository:
-https://hub.docker.com/r/YOUR_DOCKERHUB_USERNAME/nodejs-demo-app
+https://hub.docker.com/r/YOUR_DOCKERHUB_USERNAME/nodejs-firstdemo-app
 
 To pull the image:
 
-docker pull YOUR_DOCKERHUB_USERNAME/nodejs-demo-app:latest
+docker pull YOUR_DOCKERHUB_USERNAME/nodejs-firstdemo-app:latest
 
 To run the pulled image:
 
-docker run -d -p 3000:3000 YOUR_DOCKERHUB_USERNAME/nodejs-demo-app:latest
+docker run -d -p 3000:3000 YOUR_DOCKERHUB_USERNAME/nodejs-firstdemo-app:latest
 
 Learning Outcomes
 
