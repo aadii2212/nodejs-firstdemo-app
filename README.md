@@ -41,10 +41,11 @@ Application Features
 Run the Application Locally
 
 1. Clone the Repository
+   
 
 
 
-2. Navigate to the Project
+3. Navigate to the Project
 
 cd nodejs-firstdemo-app
 
@@ -62,7 +63,7 @@ http://localhost:3000
 
 Expected output:
 
-"Hello! My first DevOps CI/CD project."
+"Hello ! My first Devops CI/CD project i.e, Automate code deployment using CI/CD pipelines(GitHub Actions)"
 
 Run Tests
 
@@ -95,15 +96,15 @@ Docker Hub
 The Docker image is stored in Docker Hub.
 
 Docker Hub Repository:
-https://hub.docker.com/r/YOUR_DOCKERHUB_USERNAME/nodejs-firstdemo-app
+https://hub.docker.com/r/aadii2212/nodejs-firstdemo-app
 
 To pull the image:
 
-docker pull YOUR_DOCKERHUB_USERNAME/nodejs-firstdemo-app:latest
+docker pull aadii2212/nodejs-firstdemo-app:latest
 
 To run the pulled image:
 
-docker run -d -p 3000:3000 YOUR_DOCKERHUB_USERNAME/nodejs-firstdemo-app:latest
+docker run -d -p 3000:3000 aadii2212/nodejs-firstdemo-app:latest
 
 Learning Outcomes
 
